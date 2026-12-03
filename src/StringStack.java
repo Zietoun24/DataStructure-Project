@@ -60,5 +60,22 @@ public class StringStack {
     public int size() {
         return this.counter + 1;
     }
+    public void clear() {
+        for (int i = size(); i > 0; i--) {
+            arrayStack[i] = "";
+        }
+        counter = -1;
+    }
+    public void elements() {
+        if (isEmpty()) {
+            throw new IllegalStateException("Stack is empty");
+        }
+        else {
+            for (int i = counter; i >= 0; i--) {
+                System.out.print(arrayStack[i] + " ");
+            }
+            System.out.print('\n');
+        }
+    }
 }
 
