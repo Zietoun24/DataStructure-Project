@@ -6,6 +6,7 @@ public class Main{
                  stack1.push("lol");
                  stack1.elements();
                System.out.println(stack1.size());  
+               stack1.pop();
     }
 }
 
