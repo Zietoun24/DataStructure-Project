@@ -57,6 +57,8 @@ public class StringStack {
     public int maxSize() {
         return this.maxSize;
     }
-
+    public int size() {
+        return this.counter + 1;
+    }
 }
 
