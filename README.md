@@ -5,3 +5,4 @@
 # 4- maxSize() Return maxSize of Stack
 # 5- isFull() Return true or false 
 # 6- isEmpty() Return true or false
+# 7- size() Return Stack Size 
