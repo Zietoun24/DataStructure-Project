@@ -6,3 +6,5 @@
 - isFull() Return true or false
 - isEmpty() Return true or false
 - size() Return Stack Size 
+- clear () Remove all Elements
+- Elements () To see all items in Stack
