@@ -25,17 +25,17 @@ public class StringStack {
         throw new IllegalStateException("Stack is empty");
     }
     else {
-        this.counter--;
         top = arrayStack[counter];
+        this.counter--;
     }
     }
-    public void top () {
+    public String top () {
         if (isEmpty()) {
-            System.out.println(-1);
+            return "-1";
         }
         else {
             this.top = arrayStack[counter];
-            System.out.println(top);
+            return top;
         }
     }
         public boolean isEmpty() {
@@ -61,20 +61,31 @@ public class StringStack {
         return this.counter + 1;
     }
     public void clear() {
-        for (int i = size(); i > 0; i--) {
-            arrayStack[i] = "";
+        for (int i = counter; i > 0; i--) {
+            arrayStack[i] = null;
         }
         counter = -1;
     }
     public void elements() {
         if (isEmpty()) {
-            throw new IllegalStateException("Stack is empty");
+            System.out.println("[Empty]");
         }
         else {
             for (int i = counter; i >= 0; i--) {
-                System.out.print(arrayStack[i] + " ");
+                if (i == 0 && i == counter) {
+                    System.out.print("["+ arrayStack[i] + "] ");
+                }
+                else {
+                    if (i == 0) {
+                        System.out.print(arrayStack[i] + "] ");
+                    }
+                    else {
+                        if (i == counter) System.out.print("[");
+                        System.out.print(arrayStack[i] + " -> ");
+                    }
+                }
             }
-            System.out.print('\n');
+            System.out.print("(Top: " + top() + ")\n");
         }
     }
     
